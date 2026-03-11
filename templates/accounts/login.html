@@ -1,0 +1,7 @@
+<h2>Student Login</h2>
+
+<form action={% url 'login' %} method="POST">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Login</button>
+</form>

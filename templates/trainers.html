@@ -1,0 +1,23 @@
+{% load static %}
+<h2>Trainer List</h2>
+
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+<table border="1">
+    <thead>
+        <tr>
+            <th>Full Name</th>
+            <th>Email</th>
+            <th>Expertise</th>
+        </tr>
+    </thead>
+    <tbody>
+    {% for trainer in trainers %}
+        <tr>
+            <td>{{ trainer.first_name }} {{ trainer.last_name }}</td>
+            <td>{{ trainer.email }}</td>
+            <td>{{ trainer.expertise }}</td>
+        </tr>
+    {% endfor %}
+    </tbody>
+</table>
+<a href="{% url 'home' %}">Home</a>

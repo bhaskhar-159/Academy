@@ -1,0 +1,23 @@
+{% load static %}
+<h2>Course List</h2>
+
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+<table border="1">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Duration</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>    
+    {% for course in courses %}
+        <tr>
+            <td>{{ course.course_name }}</td>
+            <td>{{ course.duration }}</td>
+            <td>{{ course.description }}</td>
+        </tr>
+    {% endfor %}
+    </tbody>
+</table>
+<a href="{% url 'home' %}">Home</a>
